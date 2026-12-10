@@ -27,7 +27,7 @@ keywords:
 # Recruitment band near the bottom of the page
 join_title: "Join us as a postdoctoral researcher"
 join_text: >-
-  We are looking for a postdoctoral researcher for the full four-year project
+  We are looking for a postdoctoral researcher for a three-year period
   to lead research on the graphical foundations of context-specific models and
   on causal effect identification, from theorems to software.
 join_skills:

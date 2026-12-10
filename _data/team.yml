@@ -3,21 +3,17 @@
 #        or leave empty to show initials.
 
 - name: "Santtu Tikka"
-  role: "Principal Investigator"
+  role: "Assistant Professor (PI)"
   photo: ""
   bio: >-
-    Statistician working on causal inference, graphical models and
-    statistical software. Author of the R packages causaleffect and
-    dosearch for causal effect identification.
-    [Add your position, research interests and a sentence or two about
-    your background.]
+    I study the theory and algorithms of causal inference. My research focuses on the identifiability of causal effects, missing data, causal graphs, and the development of algorithms for challenging inference problems. Causal inference helps determine which factors truly produce observed effects and how interventions change outcomes. This is essential in fields such as medicine, the social sciences, artificial intelligence, and evidence-based decision-making.
   links:
     - label: "ORCID"
       url: "https://orcid.org/0000-0003-4039-4342"
     - label: "GitHub"
       url: "https://github.com/santikka"
-    # - label: "JYU profile"
-    #   url: "https://www.jyu.fi/..."
+    - label: "JYU profile"
+      url: "https://www.jyu.fi/fi/henkilot/santtu-tikka"
 
 # Add new members when they join, for example:
 # - name: "First Last"

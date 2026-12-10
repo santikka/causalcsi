@@ -25,9 +25,8 @@ description: >-
 
 Before the official advertisement is out, you are welcome to send an informal
 enquiry. Please include a short CV and a few lines about your research
-interests, and write "Postdoc" or "Doctoral researcher" in the subject line.
-Read more about the [postdoctoral]({{ '/group/' | relative_url }}#postdoc) and
-[doctoral]({{ '/group/' | relative_url }}#doctoral) positions.
+interests, and write "Causal CSI Postdoc" in the subject line.
+Read more about the [postdoctoral]({{ '/group/' | relative_url }}#postdoc) position.
 
 ## Postal address
 

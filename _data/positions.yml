@@ -6,13 +6,6 @@
 - id: postdoc
   open: true
   title: "Postdoctoral Researcher"
-  duration: "4 years (full project period)"
-  apply_url: ""
-  deadline: ""
-
-- id: doctoral
-  open: true
-  title: "Doctoral Researcher"
-  duration: "4 years, leading to a doctoral degree"
+  duration: "3 years"
   apply_url: ""
   deadline: ""

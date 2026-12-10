@@ -7,8 +7,8 @@
 
 # --- Project --------------------------------------------------------
 # TODO: replace with the official project title / acronym.
-title: "Context-Specific Causal Inference"
-short_title: "CSI Causal"
+title: Causal Inference using Context-Specific Independence Relations"
+short_title: "Causal CSI"
 tagline: "Graphical foundations, identification and data fusion when causal mechanisms depend on context"
 description: >-
   An Academy project at the University of Jyväskylä, funded by the Research
@@ -20,15 +20,15 @@ project:
   funding_instrument: "Academy project"
   host: "University of Jyväskylä"
   unit: "Department of Mathematics and Statistics"
-  period: "2027–2031 (TBA)"        # TODO: exact start and end dates
+  period: "1.1.2027–31.12.2031"
   duration: "4 years"
 
 # --- Principal investigator and contact ------------------------------
 pi:
   name: "Santtu Tikka"
-  title: "Principal Investigator"
-  email: "santtu.tikka@jyu.fi"   # TODO: check
-  profile_url: ""                # TODO: link to your JYU people page (hidden while empty)
+  title: "Assistant Professor (PI)"
+  email: "santtu.tikka@jyu.fi"
+  profile_url: "https://www.jyu.fi/fi/henkilot/santtu-tikka"
 
 contact:
   postal: |
