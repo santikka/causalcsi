@@ -1,0 +1,71 @@
+# =====================================================================
+#  Site settings: edit the values below, then commit. GitHub Pages
+#  rebuilds the site automatically within a minute or two.
+#  (Changes to this file are not picked up by `jekyll serve` without a
+#  restart when previewing locally.)
+# =====================================================================
+
+# --- Project --------------------------------------------------------
+# TODO: replace with the official project title / acronym.
+title: "Context-Specific Causal Inference"
+short_title: "CSI Causal"
+tagline: "Graphical foundations, identification and data fusion when causal mechanisms depend on context"
+description: >-
+  An Academy project at the University of Jyväskylä, funded by the Research
+  Council of Finland, on causal inference when relationships between variables
+  are active only in particular contexts.
+
+project:
+  funder: "Research Council of Finland"
+  funding_instrument: "Academy project"
+  host: "University of Jyväskylä"
+  unit: "Department of Mathematics and Statistics"
+  period: "2027–2031 (TBA)"        # TODO: exact start and end dates
+  duration: "4 years"
+
+# --- Principal investigator and contact ------------------------------
+pi:
+  name: "Santtu Tikka"
+  title: "Principal Investigator"
+  email: "santtu.tikka@jyu.fi"   # TODO: check
+  profile_url: ""                # TODO: link to your JYU people page (hidden while empty)
+
+contact:
+  postal: |
+    Department of Mathematics and Statistics
+    P.O. Box 35
+    FI-40014 University of Jyväskylä
+    Finland
+  visiting: ""     # TODO (optional), e.g. building and room
+
+# --- Logos ------------------------------------------------------------
+# Replace the placeholder files with the official logos, or point these
+# paths to new files (SVG or PNG) that you add to assets/img/.
+logos:
+  jyu: "/assets/img/logo-jyu.svg"
+  jyu_alt: "University of Jyväskylä"
+  jyu_url: "https://www.jyu.fi/en"
+  rcf: "/assets/img/logo-rcf.svg"
+  rcf_alt: "Research Council of Finland"
+  rcf_url: "https://www.aka.fi/en/"
+
+# --- GitHub Pages / URLs ---------------------------------------------
+# For a project site at https://USER.github.io/REPO set:
+#   url: "https://USER.github.io"   and   baseurl: "/REPO"
+# For a user/organisation site or a custom domain, leave baseurl empty.
+url: ""
+baseurl: ""
+
+# --- Build settings (normally no need to touch) -----------------------
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+  auto_ids: true
+permalink: pretty
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - .jekyll-cache

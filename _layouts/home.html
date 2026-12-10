@@ -1,0 +1,81 @@
+---
+layout: default
+---
+<!-- Hero: text comes from the front matter of index.md -->
+<section class="hero">
+  <div class="container hero__inner">
+    <div class="hero__text">
+      <p class="kicker kicker--light">{{ page.hero_kicker }}</p>
+      <h1 class="hero__title">{{ page.hero_title }}</h1>
+      <p class="hero__lead">{{ page.hero_lead }}</p>
+      <p class="hero__actions">
+        <a class="button button--light" href="{{ '/about/' | relative_url }}">About the project</a>
+        <a class="button button--outline" href="{{ '/group/' | relative_url }}#postdoc">Postdoc position</a>
+      </p>
+    </div>
+    <div class="hero__art" aria-hidden="true">
+      <img src="{{ '/assets/img/hero-graph.svg' | relative_url }}" alt="" width="520" height="420">
+    </div>
+  </div>
+</section>
+
+<!-- "In brief" text from the body of index.md, with the key facts box -->
+<section class="section">
+  <div class="container intro-grid">
+    <div class="prose">
+{{ content }}
+    </div>
+    <aside class="facts" aria-labelledby="facts-title">
+      <h2 id="facts-title" class="facts__title">Key facts</h2>
+      <dl>
+        <dt>Funding</dt>
+        <dd>{{ site.project.funding_instrument }}, {{ site.project.funder }}</dd>
+        <dt>Host</dt>
+        <dd>{{ site.project.unit }}, {{ site.project.host }}</dd>
+        <dt>Project period</dt>
+        <dd>{{ site.project.period }}</dd>
+        <dt>Team</dt>
+        <dd>Principal investigator, postdoctoral researcher and doctoral researcher</dd>
+        <dt>Keywords</dt>
+        <dd>{{ page.keywords | join: ", " }}</dd>
+      </dl>
+    </aside>
+  </div>
+</section>
+
+<!-- Worked example (edit in _includes/example.html) -->
+<section class="section section--grey">
+  <div class="container">
+{% include example.html %}
+  </div>
+</section>
+
+<!-- Work packages (edit in _data/workplan.yml) -->
+<section class="section section--beige">
+  <div class="container">
+    <h2 class="section__title">Three work packages</h2>
+    <p class="section__lead">The research questions build on one another, from the theory of labelled graphs to tools that combine real data sources.</p>
+{% include wp-cards.html %}
+  </div>
+</section>
+
+<!-- Recruitment band -->
+<section class="section section--blue">
+  <div class="container join">
+    <div class="join__text">
+      <h2>{{ page.join_title }}</h2>
+      <p>{{ page.join_text }}</p>
+      <ul class="chips" aria-label="Useful skills">
+        {%- for skill in page.join_skills %}
+        <li>{{ skill }}</li>
+        {%- endfor %}
+      </ul>
+    </div>
+    <p class="join__action">
+      <a class="button button--light" href="{{ '/group/' | relative_url }}#postdoc">Read about the position</a>
+    </p>
+  </div>
+</section>
+
+<!-- Logos (edit paths in _config.yml) -->
+{% include logos.html %}

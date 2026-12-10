@@ -1,0 +1,29 @@
+<div class="timeline" role="region" aria-label="Project timeline" tabindex="0">
+  <table>
+    <caption class="visually-hidden">Timeline of the work packages by half-year</caption>
+    <thead>
+      <tr>
+        <th scope="col" rowspan="2">Work package</th>
+        <th scope="colgroup" colspan="2">Year 1</th>
+        <th scope="colgroup" colspan="2">Year 2</th>
+        <th scope="colgroup" colspan="2">Year 3</th>
+        <th scope="colgroup" colspan="2">Year 4</th>
+      </tr>
+      <tr class="timeline__halves">
+        <th scope="col">H1</th><th scope="col">H2</th><th scope="col">H1</th><th scope="col">H2</th>
+        <th scope="col">H1</th><th scope="col">H2</th><th scope="col">H1</th><th scope="col">H2</th>
+      </tr>
+    </thead>
+    <tbody>
+      {%- for wp in site.data.workplan %}
+      <tr>
+        <th scope="row"><a href="#{{ wp.id | downcase }}">{{ wp.id }}</a> <span class="timeline__wptitle">{{ wp.title }}</span></th>
+        {%- for v in wp.schedule %}
+        <td class="tl tl--{{ v }}"><span class="visually-hidden">{% if v == 2 %}main activity{% elsif v == 1 %}lower intensity{% else %}no activity{% endif %}</span></td>
+        {%- endfor %}
+      </tr>
+      {%- endfor %}
+    </tbody>
+  </table>
+  <p class="timeline__legend"><span class="tl-key tl--2"></span> Main activity <span class="tl-key tl--1"></span> Lower intensity</p>
+</div>

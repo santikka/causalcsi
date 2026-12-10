@@ -1,0 +1,23 @@
+<div class="project-pubs">
+  {%- if site.data.publications and site.data.publications.size > 0 %}
+  <ul class="pub-list">
+    {%- for pub in site.data.publications %}
+    <li>
+      <span class="pub__authors">{{ pub.authors }}</span> ({{ pub.year }}).
+      {%- if pub.doi %}
+      <a class="pub__title" href="https://doi.org/{{ pub.doi }}">{{ pub.title }}</a>.
+      {%- elsif pub.url %}
+      <a class="pub__title" href="{{ pub.url }}">{{ pub.title }}</a>.
+      {%- else %}
+      <span class="pub__title">{{ pub.title }}</span>.
+      {%- endif %}
+      <span class="pub__venue">{{ pub.venue }}</span>.
+      {%- if pub.preprint %} <a class="pub__extra" href="{{ pub.preprint }}">Preprint</a>{% endif %}
+      {%- if pub.code %} <a class="pub__extra" href="{{ pub.code }}">Code</a>{% endif %}
+    </li>
+    {%- endfor %}
+  </ul>
+  {%- else %}
+  <p class="notice">The project has not yet produced publications. Articles, preprints, software releases and theses will be listed here as they appear.</p>
+  {%- endif %}
+</div>

@@ -1,0 +1,10 @@
+{%- comment -%}
+  Inline citation. In a page, write: include cite.html key="tikka2019"
+  inside Liquid tag braces. The key must exist in _data/references.yml.
+{%- endcomment -%}
+{%- assign ref = site.data.references | where: "key", include.key | first -%}
+{%- if ref -%}
+<a class="cite" href="{{ '/publications/' | relative_url }}#ref-{{ ref.key }}">{{ ref.cite }}</a>
+{%- else -%}
+[missing reference: {{ include.key }}]
+{%- endif -%}

@@ -1,0 +1,15 @@
+<div class="example" id="example">
+  <div class="example__intro">
+    <p class="kicker">Example</p>
+    {%- assign h = include.heading | default: "h2" %}
+    <{{ h }} class="section__title">When does an antibiotic matter?</{{ h }}>
+    <p>Antibiotics act on bacteria, not on viruses. For a patient whose pneumonia is viral, receiving an antibiotic is not expected to change recovery; for a patient with bacterial pneumonia it may matter a great deal. The relationship between treatment and outcome exists only in one <em>context</em>.</p>
+  </div>
+  <figure class="ldag-figure">
+{% include ldag-example.html %}
+    <figcaption>An ordinary causal graph (a) can only say that the antibiotic may affect recovery. A labelled graph (b) records the exception on the arrow itself. Fixing the context gives an ordinary graph for that context (c).</figcaption>
+  </figure>
+  <div class="example__why">
+    <p><strong>Why it matters.</strong> Knowledge of this kind is a <em>context-specific independence</em>: recovery does not depend on the antibiotic once we know that the infection is viral. Such knowledge can imply further independences that no ordinary graph shows, and it can make a causal effect estimable from data in situations where standard graphical methods have to give up ({% include cite.html key="tikka2019" %}). The project asks exactly when this happens, and at what computational cost.</p>
+  </div>
+</div>

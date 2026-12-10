@@ -1,0 +1,17 @@
+<div class="references">
+  {%- for topic in site.data.reference_topics %}
+  {%- assign refs = site.data.references | where: "topic", topic.id %}
+  {%- if refs.size > 0 %}
+  <h3>{{ topic.title }}</h3>
+  <ul class="pub-list">
+    {%- for ref in refs %}
+    <li id="ref-{{ ref.key }}">
+      <span class="pub__authors">{{ ref.authors }}</span> ({{ ref.year }}).
+      <a class="pub__title" href="{{ ref.link }}">{{ ref.title }}</a>.
+      <span class="pub__venue">{{ ref.venue }}</span>.
+    </li>
+    {%- endfor %}
+  </ul>
+  {%- endif %}
+  {%- endfor %}
+</div>

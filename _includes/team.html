@@ -1,0 +1,24 @@
+<ul class="team" role="list">
+  {%- for member in site.data.team %}
+  <li class="person">
+    {%- if member.photo and member.photo != "" %}
+    <img class="person__photo" src="{{ member.photo | relative_url }}" alt="" width="120" height="120">
+    {%- else %}
+    {%- assign parts = member.name | split: " " %}
+    <span class="person__photo person__photo--initials" aria-hidden="true">{{ parts.first | slice: 0 }}{{ parts.last | slice: 0 }}</span>
+    {%- endif %}
+    <div>
+      <h3 class="person__name">{{ member.name }}</h3>
+      <p class="person__role">{{ member.role }}</p>
+      <p>{{ member.bio }}</p>
+      {%- if member.links and member.links.size > 0 %}
+      <p class="person__links">
+        {%- for link in member.links %}
+        <a href="{{ link.url }}">{{ link.label }}</a>
+        {%- endfor %}
+      </p>
+      {%- endif %}
+    </div>
+  </li>
+  {%- endfor %}
+</ul>

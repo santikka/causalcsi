@@ -1,0 +1,10 @@
+<ol class="cards" role="list">
+  {%- for wp in site.data.workplan %}
+  <li class="card">
+    <p class="card__id">{{ wp.id }}</p>
+    <h3 class="card__title">{{ wp.title }}</h3>
+    <p>{{ wp.short }}</p>
+    <a class="card__link" href="{{ '/about/' | relative_url }}#{{ wp.id | downcase }}">Research questions<span class="visually-hidden"> for {{ wp.id }}</span> →</a>
+  </li>
+  {%- endfor %}
+</ol>

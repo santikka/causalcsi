@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 80" width="260" height="80" role="img" aria-label="Placeholder for the University of Jyväskylä logo">
+  <!-- PLACEHOLDER: replace this file with the official JYU logo
+       (JYU image bank), or change `logos.jyu` in _config.yml. -->
+  <rect x="1.5" y="1.5" width="257" height="77" rx="6" fill="#ffffff" stroke="#002957" stroke-width="2" stroke-dasharray="7 5"/>
+  <text x="130" y="36" text-anchor="middle" font-family="Lato, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#002957">University of Jyväskylä</text>
+  <text x="130" y="58" text-anchor="middle" font-family="Lato, Helvetica, Arial, sans-serif" font-size="12" fill="#6B7F97">logo placeholder</text>
+</svg>

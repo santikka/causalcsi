@@ -1,0 +1,20 @@
+<div class="wp-list">
+  {%- for wp in site.data.workplan %}
+  <section class="wp" id="{{ wp.id | downcase }}" aria-labelledby="{{ wp.id | downcase }}-title">
+    <h3 id="{{ wp.id | downcase }}-title"><span class="wp__id">{{ wp.id }}</span> {{ wp.title }}</h3>
+    <p class="wp__short">{{ wp.short }}</p>
+    <h4>Research questions</h4>
+    <ul>
+      {%- for q in wp.questions %}
+      <li>{{ q }}</li>
+      {%- endfor %}
+    </ul>
+    <h4>Milestones</h4>
+    <ol class="wp__milestones">
+      {%- for m in wp.milestones %}
+      <li><span class="wp__mid">M{{ wp.id | remove: "WP" }}.{{ forloop.index }}</span> {{ m }}</li>
+      {%- endfor %}
+    </ol>
+  </section>
+  {%- endfor %}
+</div>

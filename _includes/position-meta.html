@@ -1,0 +1,21 @@
+{%- comment -%}
+  Facts box for an open position. In a page, write: include position-meta.html id="postdoc"
+  inside Liquid tag braces. The values come from _data/positions.yml.
+{%- endcomment -%}
+{%- assign pos = site.data.positions | where: "id", include.id | first -%}
+{%- if pos and pos.open -%}
+<div class="position-meta">
+  <p class="position-meta__status">Open position</p>
+  <dl>
+    <dt>Position</dt><dd>{{ pos.title }}</dd>
+    <dt>Duration</dt><dd>{{ pos.duration }}</dd>
+    <dt>Place</dt><dd>{{ site.project.unit }}, {{ site.project.host }}, Finland</dd>
+    {%- if pos.deadline and pos.deadline != "" %}<dt>Deadline</dt><dd>{{ pos.deadline }}</dd>{% endif %}
+  </dl>
+  {%- if pos.apply_url and pos.apply_url != "" %}
+  <p><a class="button" href="{{ pos.apply_url }}">Apply</a></p>
+  {%- else %}
+  <p class="position-meta__soon">The advertisement will be published here and on the University of Jyväskylä recruitment site. Informal enquiries are welcome: <a href="{{ '/contact/' | relative_url }}">contact the PI</a>.</p>
+  {%- endif %}
+</div>
+{%- endif -%}

@@ -1,0 +1,49 @@
+<div class="ldag-figure__panels">
+<svg class="ldag-panel" viewBox="0 0 320 330" role="img" aria-labelledby="ldag-a-title">
+<title id="ldag-a-title">Panel a: ordinary DAG. Infection type Z points to antibiotic X and to recovery Y, and X points to Y.</title>
+<defs><marker id="arrow-a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ldag-arrowhead"/></marker></defs>
+<line class="ldag-edge" x1="144.85" y1="93.55" x2="85.15" y2="186.45" marker-end="url(#arrow-a)"/>
+<line class="ldag-edge" x1="175.15" y1="93.55" x2="234.85" y2="186.45" marker-end="url(#arrow-a)"/>
+<line class="ldag-edge" x1="98" y1="210" x2="222" y2="210" marker-end="url(#arrow-a)"/>
+<circle class="ldag-node" cx="160" cy="70" r="28"/><text class="ldag-letter" x="160" y="77">Z</text>
+<circle class="ldag-node" cx="70" cy="210" r="28"/><text class="ldag-letter" x="70" y="217">X</text>
+<circle class="ldag-node" cx="250" cy="210" r="28"/><text class="ldag-letter" x="250" y="217">Y</text>
+<text class="ldag-label" x="160" y="28">Infection type</text>
+<text class="ldag-label" x="70" y="262">Antibiotic</text>
+<text class="ldag-label" x="250" y="262">Recovery</text>
+<text class="ldag-caption" x="160" y="300">(a) Ordinary DAG</text>
+<text class="ldag-subcaption" x="160" y="320">X may affect Y in every context</text>
+</svg>
+<svg class="ldag-panel" viewBox="0 0 320 330" role="img" aria-labelledby="ldag-b-title">
+<title id="ldag-b-title">Panel b: labelled DAG. The same graph, but the arrow from X to Y carries the label Z equals viral, meaning the arrow is absent when the infection is viral.</title>
+<defs><marker id="arrow-b" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ldag-arrowhead"/></marker></defs>
+<line class="ldag-edge" x1="144.85" y1="93.55" x2="85.15" y2="186.45" marker-end="url(#arrow-b)"/>
+<line class="ldag-edge" x1="175.15" y1="93.55" x2="234.85" y2="186.45" marker-end="url(#arrow-b)"/>
+<line class="ldag-edge" x1="98" y1="210" x2="222" y2="210" marker-end="url(#arrow-b)"/>
+<rect class="ldag-tag" x="116" y="167" width="88" height="26" rx="13"/>
+<text class="ldag-tag-text" x="160" y="185">Z = viral</text>
+<circle class="ldag-node" cx="160" cy="70" r="28"/><text class="ldag-letter" x="160" y="77">Z</text>
+<circle class="ldag-node" cx="70" cy="210" r="28"/><text class="ldag-letter" x="70" y="217">X</text>
+<circle class="ldag-node" cx="250" cy="210" r="28"/><text class="ldag-letter" x="250" y="217">Y</text>
+<text class="ldag-label" x="160" y="28">Infection type</text>
+<text class="ldag-label" x="70" y="262">Antibiotic</text>
+<text class="ldag-label" x="250" y="262">Recovery</text>
+<text class="ldag-caption" x="160" y="300">(b) Labelled DAG (LDAG)</text>
+<text class="ldag-subcaption" x="160" y="320">the arrow X → Y is absent if Z = viral</text>
+</svg>
+<svg class="ldag-panel" viewBox="0 0 320 330" role="img" aria-labelledby="ldag-c-title">
+<title id="ldag-c-title">Panel c: context-specific DAG for the context Z equals viral. Z points to X and to Y, and the arrow from X to Y has been removed.</title>
+<defs><marker id="arrow-c" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ldag-arrowhead"/></marker></defs>
+<line class="ldag-edge" x1="144.85" y1="93.55" x2="85.15" y2="186.45" marker-end="url(#arrow-c)"/>
+<line class="ldag-edge" x1="175.15" y1="93.55" x2="234.85" y2="186.45" marker-end="url(#arrow-c)"/>
+<line class="ldag-edge ldag-edge--removed" x1="98" y1="210" x2="222" y2="210"/>
+<circle class="ldag-node ldag-node--context" cx="160" cy="70" r="28"/><text class="ldag-letter" x="160" y="77">Z</text>
+<circle class="ldag-node" cx="70" cy="210" r="28"/><text class="ldag-letter" x="70" y="217">X</text>
+<circle class="ldag-node" cx="250" cy="210" r="28"/><text class="ldag-letter" x="250" y="217">Y</text>
+<text class="ldag-label" x="160" y="28">Infection type = viral</text>
+<text class="ldag-label" x="70" y="262">Antibiotic</text>
+<text class="ldag-label" x="250" y="262">Recovery</text>
+<text class="ldag-caption" x="160" y="300">(c) Context-specific DAG</text>
+<text class="ldag-subcaption" x="160" y="320">for the context Z = viral</text>
+</svg>
+</div>

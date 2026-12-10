@@ -1,0 +1,25 @@
+<footer class="site-footer">
+  <div class="container site-footer__grid">
+    <div>
+      <p class="site-footer__title">{{ site.title }}</p>
+      <p>{{ site.project.funding_instrument }} funded by the {{ site.project.funder }}, hosted by the {{ site.project.unit }}, {{ site.project.host }}.</p>
+    </div>
+    <nav aria-label="Footer">
+      <p class="site-footer__heading">Pages</p>
+      <ul>
+        {%- for item in site.data.navigation %}
+        <li><a href="{{ item.url | relative_url }}">{{ item.title }}</a></li>
+        {%- endfor %}
+      </ul>
+    </nav>
+    <div>
+      <p class="site-footer__heading">Contact</p>
+      <p>{{ site.pi.name }}, {{ site.pi.title }}<br>
+      <a href="mailto:{{ site.pi.email }}">{{ site.pi.email }}</a></p>
+      <p class="site-footer__address">{{ site.contact.postal | strip | newline_to_br }}</p>
+    </div>
+  </div>
+  <div class="container site-footer__bottom">
+    <p>© {{ site.time | date: "%Y" }} {{ site.project.host }} · Site built with Jekyll and GitHub Pages</p>
+  </div>
+</footer>

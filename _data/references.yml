@@ -1,0 +1,114 @@
+# Key references from the research plan. Listed on the Publications page
+# and cited on other pages with:
+#   {% include cite.html key="tikka2019" %}
+#
+# Fields: key, authors, year, title, venue, link, topic
+# `topic` must be one of the group names in `_data/reference_topics.yml`.
+
+- key: boutilier1996
+  topic: csi
+  authors: "C. Boutilier, N. Friedman, M. Goldszmidt and D. Koller"
+  year: 1996
+  title: "Context-specific independence in Bayesian networks"
+  venue: "Proceedings of the 12th Conference on Uncertainty in Artificial Intelligence (UAI)"
+  link: "https://arxiv.org/abs/1302.3562"
+  cite: "Boutilier et al., 1996"
+
+- key: pensar2015
+  topic: csi
+  authors: "J. Pensar, H. Nyman, T. Koski and J. Corander"
+  year: 2015
+  title: "Labeled directed acyclic graphs: a generalization of context-specific independence in directed graphical models"
+  venue: "Data Mining and Knowledge Discovery 29(2), 503–533"
+  link: "https://doi.org/10.1007/s10618-014-0355-0"
+  cite: "Pensar et al., 2015"
+
+- key: duarte2021
+  topic: csi
+  authors: "E. Duarte and L. Solus"
+  year: 2021
+  title: "Representation of context-specific causal models with observational and interventional data"
+  venue: "arXiv:2101.09271"
+  link: "https://arxiv.org/abs/2101.09271"
+  cite: "Duarte and Solus, 2021"
+
+- key: pearl1995
+  topic: identification
+  authors: "J. Pearl"
+  year: 1995
+  title: "Causal diagrams for empirical research"
+  venue: "Biometrika 82(4), 669–688"
+  link: "https://doi.org/10.1093/biomet/82.4.669"
+  cite: "Pearl, 1995"
+
+- key: tikka2019
+  topic: identification
+  authors: "S. Tikka, A. Hyttinen and J. Karvanen"
+  year: 2019
+  title: "Identifying causal effects via context-specific independence relations"
+  venue: "Advances in Neural Information Processing Systems 32 (NeurIPS 2019)"
+  link: "https://arxiv.org/abs/2009.09768"
+  cite: "Tikka et al., 2019"
+
+- key: mokhtarian2022
+  topic: identification
+  authors: "E. Mokhtarian, F. Jamshidi, J. Etesami and N. Kiyavash"
+  year: 2022
+  title: "Causal effect identification with context-specific independence relations of control variables"
+  venue: "Proceedings of the 25th International Conference on Artificial Intelligence and Statistics (AISTATS), PMLR 151, 11237–11246"
+  link: "https://proceedings.mlr.press/v151/mokhtarian22a.html"
+  cite: "Mokhtarian et al., 2022"
+
+- key: chen2025
+  topic: identification
+  authors: "Y. Chen and A. Darwiche"
+  year: 2025
+  title: "On the granularity of causal effect identifiability"
+  venue: "arXiv:2510.16703"
+  link: "https://arxiv.org/abs/2510.16703"
+  cite: "Chen and Darwiche, 2025"
+
+- key: tikka2017
+  topic: software
+  authors: "S. Tikka and J. Karvanen"
+  year: 2017
+  title: "Identifying causal effects with the R package causaleffect"
+  venue: "Journal of Statistical Software 76(12)"
+  link: "https://doi.org/10.18637/jss.v076.i12"
+  cite: "Tikka and Karvanen, 2017"
+
+- key: tikka2021
+  topic: software
+  authors: "S. Tikka, A. Hyttinen and J. Karvanen"
+  year: 2021
+  title: "Causal effect identification from multiple incomplete data sources: a general search-based approach"
+  venue: "Journal of Statistical Software 99(5)"
+  link: "https://doi.org/10.18637/jss.v099.i05"
+  cite: "Tikka et al., 2021"
+
+- key: chernozhukov2018
+  topic: applications
+  authors: "V. Chernozhukov, D. Chetverikov, M. Demirer, E. Duflo, C. Hansen, W. Newey and J. Robins"
+  year: 2018
+  title: "Double/debiased machine learning for treatment and structural parameters"
+  venue: "The Econometrics Journal 21(1), C1–C68"
+  link: "https://doi.org/10.1111/ectj.12097"
+  cite: "Chernozhukov et al., 2018"
+
+- key: kusner2017
+  topic: applications
+  authors: "M. J. Kusner, J. Loftus, C. Russell and R. Silva"
+  year: 2017
+  title: "Counterfactual fairness"
+  venue: "Advances in Neural Information Processing Systems 30 (NeurIPS 2017)"
+  link: "https://arxiv.org/abs/1703.06856"
+  cite: "Kusner et al., 2017"
+
+- key: zhang2018
+  topic: applications
+  authors: "J. Zhang and E. Bareinboim"
+  year: 2018
+  title: "Fairness in decision-making: the causal explanation formula"
+  venue: "Proceedings of the AAAI Conference on Artificial Intelligence 32(1)"
+  link: "https://doi.org/10.1609/aaai.v32i1.11564"
+  cite: "Zhang and Bareinboim, 2018"

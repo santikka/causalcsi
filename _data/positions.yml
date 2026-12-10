@@ -1,0 +1,18 @@
+# Open positions. Set `open: false` to hide a position once it is filled.
+# apply_url: link to the advertisement (e.g. JYU's recruitment system).
+#            While empty, the page says the advertisement is coming soon.
+# deadline:  free text, e.g. "31 March 2027"; leave empty if not known.
+
+- id: postdoc
+  open: true
+  title: "Postdoctoral Researcher"
+  duration: "4 years (full project period)"
+  apply_url: ""
+  deadline: ""
+
+- id: doctoral
+  open: true
+  title: "Doctoral Researcher"
+  duration: "4 years, leading to a doctoral degree"
+  apply_url: ""
+  deadline: ""

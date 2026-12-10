@@ -1,0 +1,90 @@
+# Work packages, shown on the front page (cards) and the About page
+# (research questions, milestones and timeline).
+#
+# schedule: one value per half-year, Year 1 H1 ... Year 4 H2
+#   2 = main activity, 1 = lower intensity, 0 = no activity
+
+- id: "WP1"
+  title: "Graphical foundations of context-specific independence"
+  short: >-
+    Which independence relations does a labelled graph imply, and can they be
+    read off the graph with a criterion that is both sound and complete?
+  questions:
+    - >-
+      Which context-specific independence (CSI) relations are implied by a
+      labelled directed acyclic graph (LDAG), and can they be read off the
+      graph with a sound and complete criterion, analogous to d-separation
+      for ordinary DAGs?
+    - >-
+      Where and why do the existing sound criteria fail to be complete: in
+      particular label configurations or in particular graph structures?
+    - >-
+      What are the broadest model classes that admit sound and complete
+      graphical criteria, and if none exists in general, what is the
+      structural reason?
+    - >-
+      How hard is it computationally to evaluate such criteria, and which
+      efficient sound criteria are available when exact inference is
+      intractable?
+  milestones:
+    - "Model classes and semantics specified"
+    - "Benchmark collection of labelled graphs and counterexamples"
+    - "New sound criteria"
+    - "A completeness theorem, an impossibility result, or complete criteria for defined subclasses"
+  schedule: [2, 2, 2, 2, 1, 1, 0, 0]
+
+- id: "WP2"
+  title: "Causal effect identification"
+  short: >-
+    When does contextual knowledge make a causal effect identifiable from
+    the available data, and at what computational cost?
+  questions:
+    - >-
+      Identification under CSI is NP-hard in general. Which features cause the
+      hardness: latent variables, the location and structure of labels, the
+      number of context variables, or interactions between local CSIs?
+    - >-
+      For which restricted model classes, for example labels that involve
+      only observed context variables, can identification be decided
+      efficiently, by decomposing the problem by context or reducing it to
+      established identification problems?
+    - >-
+      Can sound and complete identification algorithms be built from
+      graphical transformations and the CSI-calculus, and when an effect is
+      not identifiable, can a witness of non-identifiability be constructed?
+    - >-
+      Which classes remain hard, and which parameters (labels, contexts,
+      latent variables) control their complexity?
+  milestones:
+    - "Structural sources of hardness characterised"
+    - "Identifiability and complexity results for selected subclasses"
+    - "Sound identification algorithms implemented"
+    - "Completeness results or non-identifiability criteria for target classes"
+  schedule: [1, 2, 2, 2, 2, 2, 1, 0]
+
+- id: "WP3"
+  title: "Context-dependent data fusion"
+  short: >-
+    How can data sources whose mechanisms or availability differ across
+    contexts be combined to answer a causal question?
+  questions:
+    - >-
+      How can selection, missing data and differences between domains be
+      represented jointly in a single LDAG, using indicators for data source,
+      selection and missingness?
+    - >-
+      When do context-specific similarities between data sources allow
+      information to be transferred from one source to another?
+    - >-
+      What is the value of CSI information compared with ordinary DAGs when
+      methods are tested on data with a known ground truth?
+    - >-
+      How should identified effects be estimated when the relevant contexts
+      are sparse or unevenly represented, for example with Bayesian partial
+      pooling or double machine learning?
+  milestones:
+    - "Graphical representation of context-dependent selection, missingness and domain differences"
+    - "Identification results for specified combinations of data sources"
+    - "Data-fusion algorithms implemented and evaluated"
+    - "Demonstrations with openly available data"
+  schedule: [0, 0, 1, 1, 2, 2, 2, 2]

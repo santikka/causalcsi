@@ -1,0 +1,9 @@
+# Headings used to group the key references on the Publications page.
+- id: csi
+  title: "Context-specific independence and labelled graphs"
+- id: identification
+  title: "Causal effect identification"
+- id: software
+  title: "Software"
+- id: applications
+  title: "Estimation and applications"

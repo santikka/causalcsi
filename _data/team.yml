@@ -1,0 +1,28 @@
+# Members of the research group, shown on the Research Group page.
+# photo: path to an image in assets/img/ (square, at least 400 x 400 px),
+#        or leave empty to show initials.
+
+- name: "Santtu Tikka"
+  role: "Principal Investigator"
+  photo: ""
+  bio: >-
+    Statistician working on causal inference, graphical models and
+    statistical software. Author of the R packages causaleffect and
+    dosearch for causal effect identification.
+    [Add your position, research interests and a sentence or two about
+    your background.]
+  links:
+    - label: "ORCID"
+      url: "https://orcid.org/0000-0003-4039-4342"
+    - label: "GitHub"
+      url: "https://github.com/santikka"
+    # - label: "JYU profile"
+    #   url: "https://www.jyu.fi/..."
+
+# Add new members when they join, for example:
+# - name: "First Last"
+#   role: "Postdoctoral Researcher"
+#   photo: "/assets/img/first-last.jpg"
+#   bio: >-
+#     Short description.
+#   links: []
