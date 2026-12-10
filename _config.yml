@@ -6,7 +6,6 @@
 # =====================================================================
 
 # --- Project --------------------------------------------------------
-# TODO: replace with the official project title / acronym.
 title: Causal Inference using Context-Specific Independence Relations"
 short_title: "Causal CSI"
 tagline: "Graphical foundations, identification and data fusion when causal mechanisms depend on context"
@@ -53,8 +52,8 @@ logos:
 # For a project site at https://USER.github.io/REPO set:
 #   url: "https://USER.github.io"   and   baseurl: "/REPO"
 # For a user/organisation site or a custom domain, leave baseurl empty.
-url: ""
-baseurl: ""
+url: "https://santikka.github.io"
+baseurl: "/causalcsi"
 
 # --- Build settings (normally no need to touch) -----------------------
 markdown: kramdown
