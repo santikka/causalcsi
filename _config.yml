@@ -52,8 +52,8 @@ logos:
 # For a project site at https://USER.github.io/REPO set:
 #   url: "https://USER.github.io"   and   baseurl: "/REPO"
 # For a user/organisation site or a custom domain, leave baseurl empty.
-url: "https://santikka.github.io"
-baseurl: "/causalcsi"
+url: "https://SANTIKKA.github.io"
+baseurl: "/CAUSALCSI"
 
 # --- Build settings (normally no need to touch) -----------------------
 markdown: kramdown
